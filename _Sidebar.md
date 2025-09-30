@@ -1,7 +1,21 @@
 ## Pages
+
+### Home
 - [中文首页](Home-zh)
-- [English Home](Home-en)
-- [How to Run R Markdown Files in VS Code](How-to-Run-R-Markdown-Files-in-VS-Code)
-- [Why Choose VS Code over RStudio](Why-Choose-VS-Code-over-RStudio)
-- [Actions Enabled FigureYa Modules](Actions-Enabled-FigureYa-Modules)
-- [FigureYa Ecosystem](FigureYa-Ecosystem)
+- [Home (en)](Home-en)
+
+### How to Run FigureYa Locally
+- [怎样用VS Code运行FigureYa](How-to-Run-ch)
+- [How to Run R and R Markdown in VS Code (en)](How-to-Run-en)
+
+### Why VS Code
+- [为什么用VS Code而不是RStudio](Why-VS-Code-ch)
+- [Why Choose VS Code Over RStudio (en)](Why-VS-Code-en)
+
+### Run FigureYa with Actions
+- [可在线运行的FigureYa](Actions-ch)
+- [Actions Enabled FigureYa Modules (en)](Actions-en)
+
+### Ecosystem
+- [FigureYa生态系统](Ecosystem-ch)
+- [FigureYa Ecosystem (en)](Ecosystem-en)
