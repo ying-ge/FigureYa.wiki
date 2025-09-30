@@ -110,7 +110,6 @@ To make it even more convenient, these folders have been synchronized to another
 - [FigureYa152DouleCorPlot](https://github.com/ying-ge/FigureYa/tree/main/FigureYa152DouleCorPlot)
 - [FigureYa153ccgraph](https://github.com/ying-ge/FigureYa/tree/main/FigureYa153ccgraph)
 - [FigureYa154immuneSubtypes](https://github.com/ying-ge/FigureYa/tree/main/FigureYa154immuneSubtypes)
-- [FigureYa155ATAC](https://github.com/ying-ge/FigureYa/tree/main/FigureYa155ATAC)
 - [FigureYa156enrichSimulation](https://github.com/ying-ge/FigureYa/tree/main/FigureYa156enrichSimulation)
 - [FigureYa158MutationPattern](https://github.com/ying-ge/FigureYa/tree/main/FigureYa158MutationPattern)
 - [FigureYa159LR_RF_V2](https://github.com/ying-ge/FigureYa/tree/main/FigureYa159LR_RF_V2)
