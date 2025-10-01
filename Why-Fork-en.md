@@ -13,7 +13,7 @@ It’s like copying a folder from someone’s computer to your own space. You ca
 - **Contribute to projects:** If you want to suggest improvements or fix problems, you can make changes in your fork and then send a “Pull Request” to the original project owner.
 - **Keep a personal copy:** Sometimes you just want to save a project for reference or future use.
 - **Run GitHub Actions in your account:**  
-  After forking, you can use features like GitHub Actions to automatically run workflows (such as testing or building) directly in your own account—even if you don’t have permission in the original project.
+  After forking [FigureYa-Actions](https://github.com/ying-ge/FigureYa-Actions/), you can use features like GitHub Actions to automatically run workflows (such as testing or building) directly in your own account—even if you don’t have permission in the original project.
 
 ---
 
@@ -42,7 +42,7 @@ It’s like copying a folder from someone’s computer to your own space. You ca
 - Open source contribution: Fix a bug or add a new idea in your fork, then send a PR to the original author.
 - Personal collection: Fork projects you like so you can find them easily later.
 - **Running Actions for your own copy:**  
-  If the project supports GitHub Actions, you can trigger them in your fork for your own experiments.
+  [FigureYa-Actions](https://github.com/ying-ge/FigureYa-Actions/) supports GitHub Actions, you can trigger them in your fork for your own experiments.
 
 ---
 
