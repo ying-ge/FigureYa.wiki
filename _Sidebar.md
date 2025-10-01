@@ -8,6 +8,10 @@
 - [R语言高效学习策略](How-to-Learn-ch)
 - [How to Learn R](How-to-Learn-en)
 
+### How to Download FigureYa
+- [学会用 GitHub CLI](GitHub-CLI-ch)
+- [How to use GitHub CLI](GitHub-CLI-en)
+
 ### How to Run FigureYa Locally
 - [怎样用VS Code运行FigureYa](How-to-Run-ch)
 - [How to Run R and R Markdown in VS Code (en)](How-to-Run-en)
