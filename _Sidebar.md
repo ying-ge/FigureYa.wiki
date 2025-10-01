@@ -20,6 +20,10 @@
 - [为什么用VS Code而不是RStudio](Why-VS-Code-ch)
 - [Why Choose VS Code Over RStudio (en)](Why-VS-Code-en)
 
+### Why use Fork
+- [为什么要点击Fork](Why-Fork-ch)
+- [Why use Fork](Why-Fork-en)
+
 ### Run FigureYa with Actions
 - [可在线运行的FigureYa](Actions-ch)
 - [Actions Enabled FigureYa Modules (en)](Actions-en)
