@@ -4,6 +4,10 @@
 - [中文首页](Home-zh)
 - [Home (en)](Home-en)
 
+### How to Learn R
+- [R语言高效学习策略](How-to-Learn-ch)
+- [How to Learn R](How-to-Learn-en)
+
 ### How to Run FigureYa Locally
 - [怎样用VS Code运行FigureYa](How-to-Run-ch)
 - [How to Run R and R Markdown in VS Code (en)](How-to-Run-en)
