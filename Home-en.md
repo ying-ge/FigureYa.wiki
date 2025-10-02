@@ -24,7 +24,7 @@ Alternatively, you can manually browse the reports by clicking on the thumbnails
 
 ## 📦 Getting the Code and Data
 
-You have two options for accessing the files.
+You have three options for accessing the files.
 
 ### 1. Download for Offline Use
 
