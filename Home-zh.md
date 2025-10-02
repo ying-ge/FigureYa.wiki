@@ -28,13 +28,13 @@ FigureYa 的所有生成报告均托管在专属网页上，并支持强大的�
 
 #### 1. 下载离线使用
 FigureYa 的所有模块均以单独压缩的 zip 文件形式提供，便于离线使用：
-- 前往仓库的 `/compressed` 目录。
+- 前往[FigureYa-compressed仓库](https://github.com/ying-ge/FigureYa-compressed)。
 - 找到所需模块对应的 zip 文件（例如 `FigureYa123mutVSexpr.zip`）。
 - 点击文件并选择“下载”。
 
 ##### 文件可用性说明：
-- `/Actions` 文件包含所有 FigureYa 模块的完整列表。
-- 如果某些模块未列在 `all_included.txt` 中，表示其输入文件超出了 GitHub 文件大小限制。
+- [all_included.txt](https://github.com/ying-ge/FigureYa/blob/main/.github/docs/all_included.txt) 包含所有 FigureYa 模块的完整列表。
+- 如果某些模块未列在 [all_included.txt](https://github.com/ying-ge/FigureYa/blob/main/.github/docs/all_included.txt) 中，表示其输入文件超出了 GitHub 文件大小限制。
   - 对于这些较大的文件：某些 `.Rmd` 文件会包含直接下载数据文件的链接。
   - 无法直接下载的文件，请访问百度云获取资源（具体链接请见报告）。
 
