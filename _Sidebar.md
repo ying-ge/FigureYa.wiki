@@ -24,6 +24,10 @@
 - [为什么要点击Fork](Why-Fork-ch)
 - [Why use Fork](Why-Fork-en)
 
+### How to Use Issues
+- [怎样用Issues协作](How-to-Use-Issues-ch)
+- [How to use Issues](How-to-Use-Issues-en)
+
 ### Run FigureYa with Actions
 - [可在线运行的FigureYa](Actions-ch)
 - [Actions Enabled FigureYa Modules (en)](Actions-en)
