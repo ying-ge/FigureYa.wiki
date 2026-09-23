@@ -2,22 +2,47 @@
 
 FigureYa offers 300+ plotting modules covering expression profiling, immune analysis, survival analysis, single-cell, and more. With so many modules, choosing the right one becomes a challenge — names alone rarely tell you whether a template fits your data and research question.
 
-**We recommend [Scientific Figure Library (SFL)](https://github.com/xuzhougeng/ScientificFigureLibrary)**, a tool built specifically to solve the "which template?" problem.
+---
+
+## Option 1: Gallery Website Search (Simplest)
+
+Open the FigureYa gallery website and search directly — this is the fastest way to find modules:
+
+- 🔗 **FigureYa Gallery**: [https://ying-ge.github.io/FigureYa/](https://ying-ge.github.io/FigureYa/)
+- 🇨🇳 **China Mirror**: [https://figureya.online/](https://figureya.online/) (faster for users in China)
+
+### How to Use
+
+1. **Keyword search**: Type a keyword, gene name, or R package name (e.g., `volcano`, `survival`, `ggplot2`) in the search box to filter modules in real time.
+2. **Filter by visualization type**: Click category buttons to browse by chart type, including:
+   - ○ Circular
+   - ∞ Network
+   - • Scatter
+   - ↔ Correlation
+   - ◇ PCA
+   - ▷ Survival
+   - … and more
+3. **Browse thumbnails**: Each module has a thumbnail showing the output — judge at a glance whether it fits your needs.
+4. **Download a single module**: **Hover your mouse over a thumbnail** — a download option for that module will appear. Click to download, no need to clone the entire repo.
+
+> 💡 Gallery search is the first step — find candidate modules here, then decide whether to download or verify further.
 
 ---
 
-## Why SFL?
+## Option 2: SFL (Most Systematic)
+
+For a more systematic approach integrated with AI coding environments, use [Scientific Figure Library (SFL)](https://github.com/xuzhougeng/ScientificFigureLibrary).
+
+### Why SFL?
 
 | Pain point | How SFL solves it |
 |---|---|
-| Reading 300+ .Rmd files one by one to decide | Search → browse thumbnails → exact preview in seconds |
+| After finding candidates on the gallery, still need to confirm data format | SFL provides exact preview to confirm data format and output |
 | Modules with similar names but different uses | Commit-pinned index of 319 modules, each with use case, input contract, and dependencies |
 | Downloading a template only to find it doesn't fit | Exact preview before materialization — no wasted effort |
-| Unsure what data format a template needs | Each module has a data profile and input contract |
+| Need to use templates directly in AI tools | Materialization writes templates into your project with a lock file |
 
----
-
-## What Is SFL?
+### What Is SFL?
 
 [Scientific Figure Library](https://github.com/xuzhougeng/ScientificFigureLibrary) is a local-first MCP server and App with a built-in FigureYa module search Provider. It does not execute plotting code — it does four things:
 
@@ -25,10 +50,6 @@ FigureYa offers 300+ plotting modules covering expression profiling, immune anal
 2. **Browse thumbnails**: View candidate module thumbnails to visually judge style fit
 3. **Exact preview**: Preview the selected module to confirm data format and output
 4. **Materialize**: Write the template file into your project directory with a lock file recording the version
-
----
-
-## How to Use
 
 ### Install
 
@@ -70,18 +91,14 @@ After installing the SFL plugin in Wisp Science, simply tell the AI:
 
 SFL searches FigureYa for matching modules (e.g., FigureYa59volcanoV2), returns thumbnails for you to browse, and after exact preview confirmation, writes the template into your project.
 
----
-
-## SFL Design Principles
+### SFL Design Principles
 
 - **No code execution**: SFL only searches, previews, and materializes — plotting is done by your R/Python environment
 - **Commit-pinned identity**: Each module is bound to a specific commit in the FigureYa repo, fully traceable
 - **No substitute plots**: On materialization failure, SFL stops — it never auto-generates a replacement figure
 - **Respects FigureYa license**: FigureYa-derived content retains CC BY-NC-SA 4.0; the iMetaMed paper is cited
 
----
-
-## More about SFL
+### More about SFL
 
 - 📦 [SFL GitHub Repository](https://github.com/xuzhougeng/ScientificFigureLibrary)
 - 📖 [SFL Protocol Documentation](https://github.com/xuzhougeng/ScientificFigureLibrary/blob/main/docs/PROTOCOL.md)
@@ -90,12 +107,16 @@ SFL searches FigureYa for matching modules (e.g., FigureYa59volcanoV2), returns 
 
 ---
 
-## Other Ways to Choose
+## Comparison
 
-If you don't use SFL, you can also:
+| | Gallery Website | SFL |
+|---|---|---|
+| **Simplicity** | ⭐⭐⭐ Simplest, just open a webpage | ⭐⭐ Requires plugin install |
+| **Search method** | Keyword + visualization type filter | Natural language plotting goal |
+| **Preview** | Thumbnail browse | Thumbnail + exact preview |
+| **Data format check** | Download and inspect yourself | Exact preview before materialization |
+| **AI tool integration** | None | Native Wisp/Codex/Claude/Cursor integration |
+| **Version tracking** | None | Commit-pinned + lock file |
+| **Best for** | Quick candidate discovery | Systematic selection + AI workflow |
 
-1. **Browse the gallery**: Find modules by thumbnail on the [FigureYa Gallery](https://ying-ge.github.io/FigureYa/) (users in China can use [figureya.online](https://figureya.online/) for faster access)
-2. **Browse by category**: FigureYa modules are organized by number; the repo directory structure gives a rough classification
-3. **Ask the AI**: In Wisp Science, describe your needs and let the AI recommend FigureYa modules
-
-> However, none of the above is as systematic as SFL — its search + exact preview + materialization workflow is currently the most reliable way to choose the right template.
+> 💡 **Recommended workflow**: Start with the gallery website to quickly find candidate modules → if you need more systematic verification or AI tool integration, use SFL for exact preview and materialization.
