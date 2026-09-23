@@ -21,22 +21,32 @@
 
 ### 2. 获取 FigureYa
 
-**方式一：用 Git 克隆**（推荐）
+**方式一：在 Wisp Science 中用自然语言获取**（最简单）
+
+直接在 Wisp Science 的聊天窗口对 AI 说：
+
+> "帮我克隆 FigureYa 仓库"
+
+AI 会自动执行 `git clone`，完成后 FigureYa 就在你的项目目录里了。如果只需某个模块，也可以说：
+
+> "帮我下载 FigureYa59volcanoV2 这个模块"
+
+**方式二：用 Git 克隆**
 
 在 Wisp Science 的终端中运行：
 ```bash
 git clone https://github.com/ying-ge/FigureYa.git
 ```
 
-**方式二：下载 ZIP**
+**方式三：下载 ZIP**
 
 前往 [FigureYa 仓库](https://github.com/ying-ge/FigureYa)，点击 Code → Download ZIP，解压到项目目录。
 
-**方式三：Fork 后克隆你自己的副本**
+**方式四：Fork 后克隆你自己的副本**
 
 详见 [为什么要 Fork](https://github.com/ying-ge/FigureYa/wiki/Why-Fork-ch)。
 
-**方式四：从图库网站下载单个模块**
+**方式五：从图库网站下载单个模块**
 
 如果你只需要某一个 FigureYa 模块，无需克隆整个仓库：
 
