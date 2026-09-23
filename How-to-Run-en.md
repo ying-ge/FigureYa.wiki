@@ -101,6 +101,7 @@ The AI will:
 
 ### Next Steps
 
+- 🎯 Not sure which module to pick? [How to Choose a FigureYa Module](https://github.com/ying-ge/FigureYa/wiki/How-to-Select-en)
 - 📖 Why we recommend Wisp Science: [Why We Now Recommend Wisp Science](https://github.com/ying-ge/FigureYa/wiki/Why-VS-Code-en)
 - 🍴 Fork your FigureYa copy: [Why use Fork](https://github.com/ying-ge/FigureYa/wiki/Why-Fork-en)
 - 🌐 Run FigureYa online: [Actions Enabled FigureYa](https://github.com/ying-ge/FigureYa/wiki/Actions-en)
