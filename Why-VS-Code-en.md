@@ -1,60 +1,82 @@
-# Why Choose Visual Studio Code Over RStudio?
+# Why We Now Recommend Wisp Science
 
-RStudio and Visual Studio Code (VS Code) are both popular development tools, but VS Code offers unique features that make it an ideal choice for programming beginners and multi-language developers.
-
----
-
-### Unique Advantages of VS Code
-
-#### 1. Integrated Chat Interface
-VS Code allows integration with chat interfaces (e.g., Copilot Chat or other AI Agents) on the right-hand side, which is especially beginner-friendly:
-- **Real-Time Assistance**: You can directly ask AI questions while coding without leaving the editor.
-- **Code Guidance**: AI can help explain code, recommend best practices, or even fix errors directly.
-- **Learning Support**: For unfamiliar syntax or functions, AI provides immediate help, reducing the need to search for documentation.
-
-#### 2. Extensibility and Flexibility
-- **Multi-Language Support**: VS Code supports R, Python, JavaScript, and many other languages, making it a versatile development tool.
-- **Customizable Workflow**: Users can adjust the interface layout, shortcuts, and working environment based on their needs.
-
-#### 3. Intelligent Development Experience
-- **Code Completion**: By installing the `languageserver` extension, VS Code offers intelligent code completion and documentation lookup.
-- **Interactive Plotting Support**: Using the `httpgd` package, users can view interactive plots directly in VS Code.
+> **Update (2025)**: This page originally recommended VS Code because its AI chat interface (e.g., Copilot Chat) lets beginners ask AI while coding. A year later, [Wisp Science](https://github.com/xuzhougeng/wisp-science) takes this idea to its logical conclusion — it's not just an editor with an AI sidebar, but an AI research workbench built specifically for scientific computing. We now recommend Wisp Science for running FigureYa.
 
 ---
 
-### Comparison with RStudio
+## From VS Code to Wisp Science
 
-| Feature                  | RStudio                          | Visual Studio Code (VS Code)        |
-|--------------------------|-----------------------------------|-------------------------------------|
-| **Default R Support**     | Yes                              | Requires R extension installation   |
-| **Automatic Path Setting**| Yes                              | Requires manual configuration       |
-| **AI-Assisted Development**| No                               | Supports chat interfaces and AI agents |
-| **Multi-Language Support**| Limited to R and Python          | Supports a wide range of languages  |
+The original case for VS Code over RStudio was: **AI assistance means beginners are no longer stuck on syntax and configuration.** Wisp Science goes further:
 
----
-
-### Ideal Scenarios for Beginners
-
-1. **Real-Time Help**  
-   The chat interface allows users to quickly solve problems, reducing the time spent searching for answers.
-
-2. **Versatile Development Tool**  
-   In addition to R, VS Code supports multiple programming languages, making it perfect for beginners eager to learn more skills.
-
-3. **Higher Learning Efficiency**  
-   AI agents provide code guidance, error fixes, and learning suggestions, greatly improving learning efficiency.
+| Original reason to choose VS Code | How Wisp Science evolves it |
+|---|---|
+| Integrated chat panel | AI is native — not just chat, but an agent that reads/writes files, runs code, and manages projects |
+| Multi-language support (R, Python, etc.) | Built-in persistent Python and R kernels; variables persist across cells and turns |
+| Required manual extension installs & config | Works out of the box: bundled MCP bioinformatics tools (PubMed, GEO, ~80 databases), SSH/WSL/GPU remote compute |
+| AI could only answer questions | AI can execute full analysis: retrieve data → write code → generate figures → record decisions |
 
 ---
 
-### Next Steps for Learning
+## Key Advantages of Wisp Science
 
-- Read the [R Extension README](https://github.com/Ikuyadeu/vscode-R) to explore all features.
-- If you have any issues or suggestions, feel free to submit them on the GitHub repository.
-- Explore more VS Code learning resources:
-  - Basic Editing: [Basic Editing](https://code.visualstudio.com/docs/getstarted/keybindings).
-  - Installing Extensions: [Install an Extension](https://code.visualstudio.com/docs/editor/extension-gallery).
-  - Quick Code Navigation: [Code Navigation](https://code.visualstudio.com/docs/editor/editingevolved).
+### 1. AI-Native Research Workbench
+- **Bring your own model**: Supports OpenAI-compatible and Anthropic models, or drive Codex / Claude Code over ACP.
+- **Beyond chat**: The agent reads and writes project files, runs shell, loads reusable Skills (SKILL.md). Approval gates stay on by default.
+- **Project memory**: Restart and the full history is back. Undo a turn's file edits. Use `@` for files, `#` for saved sessions, `/` for skills.
+
+### 2. Persistent Python/R Kernels
+- Each conversation gets its own isolated kernel; variables persist across cells and turns.
+- Parallel conversations never share state.
+
+### 3. Remote Compute
+- Register local, WSL, and SSH hosts once.
+- Probe hardware, submit long Runs with live logs.
+
+### 4. Built for Science
+- ~80 scientific databases (PubMed, GEO, etc.) via bundled MCP servers.
+- Offline previews for notebooks, PDFs, Office files, and images.
+- Isolated explorations to try a direction without touching the mainline.
+- Publication Workspace that freezes manuscript revisions into verifiable Evidence Capsules.
+
+### 5. Local-First, Your Data Stays Yours
+- Your data, conversations, and credentials stay on your machines.
+- No background syncing; encrypted manual sync and project transfer under your control.
 
 ---
 
-With its chat interface and rich extensions, VS Code is not just a development tool but also a partner for learning and growth. Choose VS Code to start a more efficient and intelligent programming journey!
+## Download & Install
+
+Visit the [Wisp Science download page](https://github.com/xuzhougeng/wisp-science#get-started) and choose your OS and processor:
+
+| Platform | Package |
+|---|---|
+| Windows | Signed MSI / NSIS |
+| macOS | Signed, notarized .dmg (Apple Silicon + Intel) |
+| Linux | .deb / AppImage (x86_64 + aarch64) |
+
+After installing, open the bundled demo (no API key needed) to see a full RNA-seq trajectory. Then add a model in Settings → Models and start a project.
+
+---
+
+## Comparison: RStudio vs VS Code vs Wisp Science
+
+| Feature | RStudio | VS Code + AI plugin | Wisp Science |
+|---|---|---|---|
+| **Default R support** | Yes | Requires extension | Built-in R kernel |
+| **Default Python support** | Limited | Requires extension | Built-in Python kernel |
+| **AI assistance** | None | Chat panel | Native agent: reads/writes files, runs code |
+| **Multi-language** | R, Python | Multi-language | R, Python + MCP science databases |
+| **Persistent kernels** | R only | None | Python and R persist across turns |
+| **Remote compute** | None | None | SSH / WSL / GPU |
+| **Project memory** | None | None | Full history, undoable |
+| **Database integration** | None | None | ~80 scientific databases |
+
+---
+
+## Next Steps
+
+- 📥 Download [Wisp Science](https://github.com/xuzhougeng/wisp-science)
+- 📖 Read the quick start: [Quick Start](https://github.com/xuzhougeng/wisp-science#get-started)
+- ▶️ How to run FigureYa in Wisp Science: [How to Run FigureYa in Wisp Science](https://github.com/ying-ge/FigureYa/wiki/How-to-Run-en)
+
+> **Note**: If you are still using VS Code, the original guide remains available as a reference, but we strongly recommend upgrading to Wisp Science for the full AI-powered research experience.
