@@ -78,15 +78,41 @@ FigureYa modules are not AI-generated templates — they are written by **people
 - Parameter choices in the code are based on real data debugging experience, not default-value stacking
 - Authorship is recorded in .Rmd files
 
-### Quality Control: Multi-Layer Validation
+### Usage Scale: What Can and Cannot Be Counted
 
-| Layer | Mechanism |
+FigureYa's true usage is hard to pin down, but multiple sources paint the picture:
+
+**Traceable Data Sources**
+
+| Source | Data |
 |---|---|
-| Author self-test | Each module runs successfully with example data before submission |
-| Community use | 2,870+ users, 323 crowdfunded modules, used in real projects |
-| Issue tracking | GitHub Issues publicly records problem reports and fixes |
-| Peer review | FigureYa paper published in iMetaMed; methodology reviewed by referees |
-| Version tracking | Git commit history; every change is traceable |
+| GitHub repository | 413 stars, 258 forks |
+| GitHub gallery site | 319 modules with online HTML reports |
+| Crowdfunding model | 323 modules submitted by different users |
+| WeChat Official Account "小丫画图" | Article views, follower count |
+| FigureYa gallery website | Unique visitors (figureya.online mirror counted separately) |
+| Actions online runs | Modules executed via GitHub Actions |
+| Baidu Cloud group | Large data file downloads (group 979397987) |
+
+**Academic Citations**
+
+The FigureYa paper ([doi:10.1002/imm3.70005](https://doi.org/10.1002/imm3.70005)) has been cited 9 times since publication. A Google Scholar search for "FigureYa" finds 40+ papers mentioning or acknowledging FigureYa:
+
+- Some papers formally cite FigureYa in their methods section
+- More papers acknowledge in their text: "We would like to thank FigureYa (Xiao Ya Hua Tu) for the figure technology support"
+- Papers citing FigureYa have themselves been cited thousands of times (e.g., Deng et al. 2020 cited 142 times, Song et al. 2022 cited 161 times)
+
+**Untraceable Users**
+
+The actual number of users is far larger than what can be counted, because:
+
+1. **Download and use, no registration** — cloning the repo, downloading a ZIP, or grabbing a single module from the gallery doesn't register anywhere
+2. **Many users don't cite** — they used FigureYa code for figures but didn't mention it in their paper's methods or acknowledgments
+3. **Indirect use through platforms** — some bioinformatics plotting platforms or tools integrate FigureYa code; end users don't know FigureYa is under the hood
+4. **Teaching spread** — used as course material in training programs; students get the code directly
+5. **WeChat community** — modules shared through WeChat groups, bypassing GitHub entirely
+
+> So if you've used FigureYa but didn't cite it — that's fine. You're part of the FigureYa community just like those who acknowledged it in their papers. Of course, mentioning FigureYa in your methods or acknowledgments helps more people discover the tool and keeps the maintainers motivated.
 
 ### Paper: A Citable Academic Output
 
