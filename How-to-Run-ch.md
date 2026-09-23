@@ -101,6 +101,7 @@ AI 会：
 
 ### 下一步
 
+- 🎯 不知道选哪个模块？[怎样选择 FigureYa 模块](https://github.com/ying-ge/FigureYa/wiki/How-to-Select-ch)
 - 📖 了解为什么推荐 Wisp Science：[为什么推荐 Wisp Science](https://github.com/ying-ge/FigureYa/wiki/Why-VS-Code-ch)
 - 🍴 Fork 你的 FigureYa 副本：[为什么要 Fork](https://github.com/ying-ge/FigureYa/wiki/Why-Fork-ch)
 - 🌐 在线运行 FigureYa：[可在线运行的 FigureYa](https://github.com/ying-ge/FigureYa/wiki/Actions-ch)
