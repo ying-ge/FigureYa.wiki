@@ -1,116 +1,98 @@
-# 如何在 Visual Studio Code 中使用 R 和 R Markdown
+# 怎样用 Wisp Science 运行 FigureYa
 
-Visual Studio Code (VS Code) 是一个功能强大且灵活的代码编辑器，支持多种编程语言，包括 R。在本指南中，您将学习如何安装和配置 VS Code，并使用它来运行 R 和 R Markdown 文件。
-
-您也可以参考官方文档，了解更多细节：[Visual Studio Code R 语言支持文档](https://code.visualstudio.com/docs/languages/r)。
+> **更新（2025）**：本页原为 VS Code 配置教程。现在推荐使用 [Wisp Science](https://github.com/xuzhougeng/wisp-science)——它内置 R 和 Python 内核，无需手动配置扩展和路径，开箱即用。
 
 ---
 
-### 1. 安装和配置
+### 1. 安装 Wisp Science
 
-#### 安装必要工具
-1. **安装 R**：
-   - 前往 [R 官网](https://www.r-project.org/) 下载并安装 R（推荐版本 >= 3.4.0）。
-   - **Windows 特别提示**：安装时勾选“保存版本号到注册表”，以便 VS Code 自动检测 R 的路径。
+1. **下载安装**：
+   - 前往 [Wisp Science 下载页](https://github.com/xuzhougeng/wisp-science#get-started)，选择操作系统和处理器。
+   - macOS 为签名公证的 .dmg，Windows 为签名 MSI，Linux 为 .deb / AppImage。
 
-2. **安装 VS Code**：
-   - 前往 [VS Code 官网](https://code.visualstudio.com/) 下载并安装。
+2. **安装 R**（如尚未安装）：
+   - Wisp Science 需要系统已安装 R。前往 [R 官网](https://www.r-project.org/) 下载安装。
 
-3. **安装 R 必要依赖**：
-   - 打开 R 或 RStudio，运行以下命令安装 `languageserver`：
-     ```R
-     install.packages("languageserver")
-     ```
-
-4. **安装 VS Code 扩展**：
-   - 打开 VS Code，点击左侧扩展图标，搜索并安装以下扩展：
-     - **R**
-     - **Markdown All in One**
-     - **Code Runner**
-
-5. **推荐工具**（可选）：
-   - 安装 `radian` 和 `httpgd`，提升开发体验：
-     ```R
-     install.packages(c("radian", "httpgd"))
-     ```
-
-#### 配置 R 路径
-- **Windows 用户**：
-  - VS Code 通常会自动检测 R 的路径。如果未检测到，请手动设置：
-    - 打开命令面板（`Ctrl+Shift+P`），输入 `Preferences: Open User Settings`。
-    - 搜索 `r.rterm.windows`，并输入 R 的路径，例如：
-      ```
-      C:\\Program Files\\R\\R-4.3.0\\bin\\R.exe
-      ```
-
-- **Linux 和 macOS 用户**：
-  - 使用以下命令找到 R 的安装路径：
-    ```bash
-    which R
-    ```
-  - 然后在 VS Code 设置中搜索 `r.rterm.linux` 或 `r.rterm.mac`，并添加返回的路径。
+3. **添加模型**：
+   - 打开 Wisp Science → Settings → Models，添加你的模型（支持 OpenAI 兼容和 Anthropic 模型）。
+   - 也可以打开内置演示项目（无需 API Key）先体验。
 
 ---
 
-### 2. 运行 R 和 R Markdown 文件
+### 2. 获取 FigureYa
 
-#### 运行单段代码
-1. 打开一个 `.R` 或 `.Rmd` 文件。
-2. 将光标放在代码块中，按下 `Ctrl+Enter`。
-3. 输出会显示在 VS Code 的终端中。
+**方式一：用 Git 克隆**（推荐）
 
-#### 运行整个文件
-1. 打开 R 文件。
-2. 按下 `Ctrl+Shift+S`，整个文件会在 R 终端中运行。
+在 Wisp Science 的终端中运行：
+```bash
+git clone https://github.com/ying-ge/FigureYa.git
+```
 
-#### 渲染 R Markdown 文件
-1. 打开 `.Rmd` 文件。
-2. 在终端中运行以下命令，将 `.Rmd` 文件渲染为 HTML 或 PDF：
-   ```R
-   rmarkdown::render("your_file.Rmd")
-   ```
+**方式二：下载 ZIP**
 
----
+前往 [FigureYa 仓库](https://github.com/ying-ge/FigureYa)，点击 Code → Download ZIP，解压到项目目录。
 
-### 3. 设置工作路径
+**方式三：Fork 后克隆你自己的副本**
 
-#### RStudio 的自动路径识别
-在 RStudio 中打开 `.Rmd` 文件时，工作路径会自动设置为文件所在目录。
-
-#### VS Code 的工作路径设置
-VS Code 不会自动设置工作路径，您需要手动操作：
-1. **通过代码动态设置**：
-   在 `.Rmd` 文件开头添加以下代码，将路径设置为当前文件所在目录：
-   ```R
-   setwd(dirname(rstudioapi::getActiveDocumentContext()$path))
-   ```
-   确保已安装 `rstudioapi` 包：
-   ```R
-   install.packages("rstudioapi")
-   ```
-
-2. **推荐使用 `here` 包**：
-   使用 `here` 包管理路径，避免硬编码绝对路径：
-   ```R
-   library(here)
-   data_path <- here("data", "myfile.csv")
-   ```
-
-3. **手动设置路径**：
-   在终端中运行：
-   ```R
-   setwd("/path/to/your/project")
-   ```
+详见 [为什么要 Fork](https://github.com/ying-ge/FigureYa/wiki/Why-Fork-ch)。
 
 ---
 
-### 4. 常见问题
+### 3. 运行 FigureYa 模块
 
-- **R 终端无法打开？**
-  - 检查 R 路径是否正确设置。
-- **代码无法运行？**
-  - 确保已安装必要的 R 包（例如 `rmarkdown`、`languageserver`）。
+#### 方式一：让 AI 直接运行（推荐）
+
+在 Wisp Science 中打开 FigureYa 项目，直接对 AI 说：
+
+> "运行 FigureYa59volcanoV2 这个模块"
+
+AI 会：
+1. 读取模块的 .Rmd 文件
+2. 在内置 R 内核中运行
+3. 输出图表和结果
+4. 记录运行历史
+
+#### 方式二：手动运行代码
+
+1. 在 Wisp Science 中打开 .Rmd 文件
+2. AI 可以帮你逐块运行代码，或直接渲染整个文件：
+   ```R
+   rmarkdown::render("FigureYa59volcanoV2.Rmd")
+   ```
+3. 变量和输出在对话间持久保留，无需反复加载。
 
 ---
 
-祝您在 VS Code 中玩得愉快！如果您遇到问题，可以随时参考 [官方文档](https://code.visualstudio.com/docs/languages/r)。
+### 4. 为什么比 VS Code 更好用？
+
+| 在 VS Code 中需要手动做的事 | 在 Wisp Science 中 |
+|---|---|
+| 安装 R 扩展、Code Runner、Markdown 插件 | 内置 R 内核，无需安装扩展 |
+| 配置 R 路径（r.rterm.windows 等） | 自动检测，或 Settings 中一键设置 |
+| 手动设置工作路径 setwd() | 项目根目录即工作目录 |
+| AI 只能聊天，不能操作文件 | AI 直接读写文件、运行代码、出图 |
+| 出错后无法回退 | 可撤销某轮对话的文件编辑 |
+| 需单独安装 Python 环境做混合分析 | Python 和 R 内核共存，变量跨语言 |
+
+---
+
+### 5. 常见问题
+
+- **R 未检测到？**
+  - 在 Settings 中检查 R 解释器路径，或用 `which R` 确认安装位置。
+
+- **缺少 R 包？**
+  - 直接让 AI 安装：对 AI 说"安装这个模块需要的 R 包"。
+
+- **想用远程服务器跑？**
+  - 在 Settings → Compute 中注册 SSH 主机，可将长时间运行的任务提交到远程。
+
+---
+
+### 下一步
+
+- 📖 了解为什么推荐 Wisp Science：[为什么推荐 Wisp Science](https://github.com/ying-ge/FigureYa/wiki/Why-VS-Code-ch)
+- 🍴 Fork 你的 FigureYa 副本：[为什么要 Fork](https://github.com/ying-ge/FigureYa/wiki/Why-Fork-ch)
+- 🌐 在线运行 FigureYa：[可在线运行的 FigureYa](https://github.com/ying-ge/FigureYa/wiki/Actions-ch)
+
+> **历史说明**：如果你仍在使用 VS Code，[原来的配置指南](https://github.com/ying-ge/FigureYa/wiki/How-to-Run-en) 仍可作为参考。
