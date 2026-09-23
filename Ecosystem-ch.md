@@ -50,13 +50,19 @@
 
 ## 如何贡献新工具？
 
-1. 在本页面评论或通过 Pull Request 提交你的工具信息，包括：
+> **FigureYa 主仓库定位**：保留原有 FigureYa 框架，适当更新，不添加原有 FigureYa 以外的文件。保持独立性，方便大家在此基础上做二次开发。
+
+因此，贡献新工具的方式是：
+
+1. **在你自己的 GitHub 上新建仓库**，开发基于 FigureYa 的二次开发工具（如 AI skill、agent、插件等）。
+2. **联系维护者**，通过 [Issue](https://github.com/ying-ge/FigureYa/issues) 或 [Discussions](https://github.com/ying-ge/FigureYa/discussions) 告知以下信息：
    - 工具名称
    - 简介
    - 作者（GitHub 用户名或组织）
    - 项目链接
-2. 工具需与 FigureYa 有直接关联，或能与 FigureYa 集成使用。
-3. 欢迎补充使用说明或截图，让更多用户了解你的工具。
+3. 维护者审核后，将你的工具链接添加到上方社区工具列表。
+4. 工具需与 FigureYa 有直接关联，或能与 FigureYa 集成使用。
+5. 欢迎补充使用说明或截图，让更多用户了解你的工具。
 
 ---
 
