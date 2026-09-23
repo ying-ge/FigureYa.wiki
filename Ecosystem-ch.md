@@ -9,8 +9,8 @@
 | 工具名称 | 简介 | 作者 | 链接 |
 | --- | --- | --- | --- |
 | FigureYaLLM | FigureYa 的大模型扩展，支持集成多种智能 LLM 能力。 | [xuzhougeng](https://github.com/xuzhougeng) | [GitHub 仓库](https://github.com/xuzhougeng/FigureYaLLM) |
-| FigureYa Agent | AI 绘图智能体。通过数据画像 → 模板比较 → 按需获取源码 → 脚本适配 → 图件验收的流程，帮助用户从 FigureYa 模块库中选对模板。内置 318 个模块的轻量索引与人工模板辨析文档。 | [KabulG](https://github.com/KabulG) | [PR #53](https://github.com/ying-ge/FigureYa/pull/53) |
 | Scientific Figure Library (SFL) | 本机优先的 MCP 服务与 App，内置 FigureYa 模块检索 Provider（319 个模块，commit 固定）。支持搜索 → 浏览缩略图 → 精确预览 → 用户确认 → 材料化，适配 Wisp、Codex、Claude Code、Cursor、Pi、dsh 等多宿主。不执行绘图代码。 | [xuzhougeng](https://github.com/xuzhougeng) | [GitHub 仓库](https://github.com/xuzhougeng/ScientificFigureLibrary) |
+| FigureYa Agent | AI 绘图智能体。通过数据画像 → 模板比较 → 按需获取源码 → 脚本适配 → 图件验收的流程，帮助用户从 FigureYa 模块库中选对模板。内置 318 个模块的轻量索引与人工模板辨析文档。 | [KabulG](https://github.com/KabulG) | [Figure_Ya_Agent](https://github.com/KabulG/Figure_Ya_Agent) |
 
 *欢迎补充更多工具！*
 
@@ -68,7 +68,7 @@
 
 ## 📞 联系与交流
 
-- 有建议、问题或想加入开发讨论，请通过 Issue 或 Discussions 与我们联系。
+- 有建议、问题或想加入开发讨论，请通过 Issue 或 Discussions 或微信（ID：epigenomics）与我们联系。
 
 让我们共同打造 FigureYa 生态，欢迎你的加入与贡献！
 
