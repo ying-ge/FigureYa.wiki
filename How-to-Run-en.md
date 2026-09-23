@@ -36,6 +36,16 @@ Go to the [FigureYa repository](https://github.com/ying-ge/FigureYa), click Code
 
 See [Why use Fork](https://github.com/ying-ge/FigureYa/wiki/Why-Fork-en).
 
+**Option D: Download a single module from the gallery**
+
+If you only need one FigureYa module, there's no need to clone the entire repo:
+
+1. Open the [FigureYa Gallery](https://ying-ge.github.io/FigureYa/) and browse the thumbnails to find the module you need.
+2. **Hover your mouse over a thumbnail** — a download option for that module will appear. Click to download the individual module file.
+3. Place the downloaded file in your project directory and you're ready to go.
+
+> 🇨🇳 **Faster download for users in China**: If GitHub is slow, use the mirror site [https://figureya.online/](https://figureya.online/) — same steps, faster speeds.
+
 ---
 
 ### 3. Run FigureYa Modules
