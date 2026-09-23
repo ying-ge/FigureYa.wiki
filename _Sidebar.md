@@ -12,13 +12,17 @@
 - [学会用 GitHub CLI](GitHub-CLI-ch)
 - [How to use GitHub CLI](GitHub-CLI-en)
 
-### How to Run FigureYa Locally
-- [怎样用VS Code运行FigureYa](How-to-Run-ch)
-- [How to Run R and R Markdown in VS Code (en)](How-to-Run-en)
+### How to Select a Module
+- [怎样选择 FigureYa 模块](How-to-Select-ch)
+- [How to Choose a FigureYa Module](How-to-Select-en)
 
-### Why VS Code
-- [为什么用VS Code而不是RStudio](Why-VS-Code-ch)
-- [Why Choose VS Code Over RStudio (en)](Why-VS-Code-en)
+### How to Run FigureYa Locally
+- [怎样用 Wisp Science 运行 FigureYa](How-to-Run-ch)
+- [How to Run FigureYa in Wisp Science](How-to-Run-en)
+
+### Why Wisp Science
+- [为什么推荐 Wisp Science](Why-VS-Code-ch)
+- [Why We Now Recommend Wisp Science](Why-VS-Code-en)
 
 ### Why use Fork
 - [为什么要点击Fork](Why-Fork-ch)
