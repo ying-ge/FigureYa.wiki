@@ -21,22 +21,32 @@
 
 ### 2. Get FigureYa
 
-**Option A: Git Clone** (recommended)
+**Option A: Use natural language in Wisp Science** (simplest)
+
+Just tell the AI in Wisp Science's chat:
+
+> "Clone the FigureYa repository for me"
+
+The AI will run `git clone` automatically — FigureYa will be in your project directory when it's done. If you only need one module:
+
+> "Download the FigureYa59volcanoV2 module for me"
+
+**Option B: Git Clone**
 
 Run in Wisp Science's terminal:
 ```bash
 git clone https://github.com/ying-ge/FigureYa.git
 ```
 
-**Option B: Download ZIP**
+**Option C: Download ZIP**
 
 Go to the [FigureYa repository](https://github.com/ying-ge/FigureYa), click Code → Download ZIP, and extract to your project directory.
 
-**Option C: Fork and clone your own copy**
+**Option D: Fork and clone your own copy**
 
 See [Why use Fork](https://github.com/ying-ge/FigureYa/wiki/Why-Fork-en).
 
-**Option D: Download a single module from the gallery**
+**Option E: Download a single module from the gallery**
 
 If you only need one FigureYa module, there's no need to clone the entire repo:
 
