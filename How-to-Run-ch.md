@@ -36,6 +36,16 @@ git clone https://github.com/ying-ge/FigureYa.git
 
 详见 [为什么要 Fork](https://github.com/ying-ge/FigureYa/wiki/Why-Fork-ch)。
 
+**方式四：从图库网站下载单个模块**
+
+如果你只需要某一个 FigureYa 模块，无需克隆整个仓库：
+
+1. 打开 [FigureYa 图库](https://ying-ge.github.io/FigureYa/)，浏览缩略图找到你需要的模块。
+2. **将鼠标悬停在缩略图上**，会出现该模块对应的下载选项，点击即可下载单个模块文件。
+3. 下载后放入你的项目目录即可使用。
+
+> 🇨🇳 **中国用户加速**：如果 GitHub 下载速度慢，可以使用镜像站 [https://figureya.online/](https://figureya.online/)，操作方式相同，速度更快。
+
 ---
 
 ### 3. 运行 FigureYa 模块
