@@ -29,7 +29,39 @@ Open the FigureYa gallery website and search directly — this is the fastest wa
 
 ---
 
-## Option 2: SFL (Most Systematic)
+## Option 2: Zread Chat AI (Most Intuitive)
+
+If you don't know which keywords or technical terms to use, you can simply chat with AI in natural language and let it find modules for you across the entire FigureYa repository.
+
+- 🔗 **Zread AI**: [https://zread.ai/ying-ge/FigureYa/](https://zread.ai/ying-ge/FigureYa/)
+
+### What Is It?
+
+[Zread](https://zread.ai/ying-ge/FigureYa/) indexes the entire FigureYa repository (README, module documentation, input formats, analysis scenarios) into a chat-ready knowledge base. You just ask questions as if chatting.
+
+### How to Use
+
+1. Open [https://zread.ai/ying-ge/FigureYa/](https://zread.ai/ying-ge/FigureYa/)
+2. Click **Ask AI** and ask in natural language, for example:
+   - "I want to draw a volcano plot for differentially expressed genes — which module?"
+   - "Is there a module that does KM survival curve + Cox regression?"
+   - "My data is a single-cell expression matrix and I need cell type annotation — which module do you recommend?"
+3. The AI answers based on the repository content and recommends the corresponding FigureYa module numbers
+
+### Features
+
+| Feature | Description |
+|---|---|
+| Natural language | No need to remember keywords or module names — describe your research question |
+| Indexes the whole repo | Not just module names, but also README, each module's input format and purpose |
+| No installation | Just open the webpage, with structured navigation (survival analysis, volcano plot, single-cell, etc.) |
+| Cites sources | AI answers cite their source files (e.g., README.md, CLAUDE.md, specific module directories) |
+
+> 💡 Zread fits the "I have some data but don't know what to plot" scenario — chat with AI to clarify your needs first, then take the recommended module number to the gallery website to download.
+
+---
+
+## Option 3: SFL (Most Systematic)
 
 For a more systematic approach integrated with AI coding environments, use [Scientific Figure Library (SFL)](https://github.com/xuzhougeng/ScientificFigureLibrary).
 
@@ -109,14 +141,14 @@ SFL searches FigureYa for matching modules (e.g., FigureYa59volcanoV2), returns 
 
 ## Comparison
 
-| | Gallery Website | SFL |
-|---|---|---|
-| **Simplicity** | ⭐⭐⭐ Simplest, just open a webpage | ⭐⭐ Requires plugin install |
-| **Search method** | Keyword + visualization type filter | Natural language plotting goal |
-| **Preview** | Thumbnail browse | Thumbnail + exact preview |
-| **Data format check** | Download and inspect yourself | Exact preview before materialization |
-| **AI tool integration** | None | Native Wisp/Codex/Claude/Cursor integration |
-| **Version tracking** | None | Commit-pinned + lock file |
-| **Best for** | Quick candidate discovery | Systematic selection + AI workflow |
+| | Gallery Website | Zread Chat AI | SFL |
+|---|---|---|---|
+| **Simplicity** | ⭐⭐⭐ Simplest, just open a webpage | ⭐⭐⭐ Just open a webpage | ⭐⭐ Requires plugin install |
+| **Search method** | Keyword + visualization type filter | Natural language chat | Natural language plotting goal |
+| **Preview** | Thumbnail browse | AI text recommendation (no thumbnails) | Thumbnail + exact preview |
+| **Data format check** | Download and inspect yourself | AI explains input format | Exact preview before materialization |
+| **AI tool integration** | None | In-page AI chat | Native Wisp/Codex/Claude/Cursor integration |
+| **Version tracking** | None | None | Commit-pinned + lock file |
+| **Best for** | Quick candidate discovery | Clarifying needs when unsure what to plot | Systematic selection + AI workflow |
 
-> 💡 **Recommended workflow**: Start with the gallery website to quickly find candidate modules → if you need more systematic verification or AI tool integration, use SFL for exact preview and materialization.
+> 💡 **Recommended workflow**: Start with Zread chat AI to clarify your needs (or search the gallery by keyword) → get candidate module numbers → download from the gallery → if you need more systematic verification or AI tool integration, use SFL for exact preview and materialization.
